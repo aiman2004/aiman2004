@@ -17,14 +17,14 @@ One scroll leads through six 3D scenes, all drawn live in the browser.
 ## Projects
 
 <p>
-  <a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-ultrafast.webp" width="50%" alt="Glass card of the project Ultrafast, with waves of light pulses"></a><a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-lunar.webp" width="50%" alt="Glass card of the project Lunar, with the Moon breaking into crystals"></a>
+  <a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-ultrafast.webp" width="50%" alt="Glass card of the project Ultrafast, with waves of light pulses"></a><a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-lunar.webp" width="50%" alt="Glass card of the project Lunar, marked as a proposal, with the Moon breaking into crystals"></a>
   <a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-momentum.webp" width="50%" alt="Glass card of the project Momentum, with green flow lines"></a><a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-toolora.webp" width="50%" alt="Glass card of the project Toolora, with a mosaic of orange tiles"></a>
   <a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-quantum.webp" width="50%" alt="Glass card of the project Quantum, with price bars above blue curves"></a><a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-experiments.webp" width="50%" alt="Glass card of the project Experiments, with a branching violet pattern"></a>
   <a href="https://aiman-abdul-azeez.pages.dev"><img align="top" src="assets/project-aetheria-lab.webp" width="100%" alt="Glass card of the project Aetheria Lab, with a golden and a violet surface that touch in single points"></a>
 </p>
 
 - **Ultrafast.** How molecules move and rearrange within femtoseconds. *Work in progress.*
-- **Lunar.** Research on nanocrystals of minerals found on the Moon. *Work in progress.*
+- **Lunar.** An experiment on nanocrystals of minerals found on the Moon. *Only a proposal, nothing has been measured yet.*
 - **Momentum.** Scientific data analysis software. *Work in progress.*
 - **Toolora.** Digital productivity tools. *Work in progress.*
 - **Quantum.** Financial analytics and visualization. *Work in progress.*
